@@ -25,7 +25,7 @@ Built during the TAU CS Hackathon (1st Place out of 50+ teams)
 ## 🎓 Education
 
 **B.Sc. in Computer Science & Business Administration**  
-Tel Aviv University · 2023–2027 (expected) · GPA: 84  
+Tel Aviv University · GPA: 86  
 
 ## 🌐 Let's Connect
 
