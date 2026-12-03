@@ -1,6 +1,8 @@
 # 👋 Hi, I'm Ori Shaked
 
-I'm a Computer Science and Business Administration student at Tel Aviv University, passionate about using software to solve real-world problems. Whether it's building emergency-response apps in 24 hours or teaching code to underprivileged students, I thrive at the intersection of creativity, logic, and impact.
+[![Resume](https://img.shields.io/badge/📄_Resume-View_PDF-red?style=for-the-badge)](https://github.com/Orie47/Orie47/blob/main/Ori_Shaked_Resume.pdf)
+
+I'm a Computer Science and Business Administration graduate of Tel Aviv University, passionate about using software to solve real-world problems. Whether it's building emergency-response apps in 24 hours or teaching code to underprivileged students, I thrive at the intersection of creativity, logic, and impact.
 
 ## 🛠 Tech Stack & Skills
 
@@ -25,7 +27,7 @@ Built during the TAU CS Hackathon (1st Place out of 50+ teams)
 ## 🎓 Education
 
 **B.Sc. in Computer Science & Business Administration**  
-Tel Aviv University · GPA: 86  
+Tel Aviv University · 2023 – 2026 · GPA: 87  
 
 ## 🌐 Let's Connect
 
