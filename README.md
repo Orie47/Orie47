@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Ori Shaked
 
 [![Resume](https://img.shields.io/badge/Resume-View_PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/Orie47/Orie47/blob/main/Ori_Shaked%27s_Resume.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ori-shaked-1b759822b/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ori-shaked/)
 [![Email](https://img.shields.io/badge/Email-orie47%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:orie47@gmail.com)
 
 **Backend-focused software engineer** · B.Sc. Computer Science & Business Administration, Tel Aviv University (2026) · 📍 Tel Aviv
