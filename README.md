@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Ori Shaked
 
-[![Resume](https://img.shields.io/badge/📄_Resume-View_PDF-red?style=for-the-badge)](https://github.com/Orie47/Orie47/blob/main/Ori_Shaked_Resume.pdf)
+[![Resume](https://img.shields.io/badge/📄_Resume-View_PDF-red?style=for-the-badge)](https://github.com/Orie47/Orie47/blob/main/Ori_Shaked%27s_Resume.pdf)
 
 I'm a Computer Science and Business Administration graduate of Tel Aviv University, passionate about using software to solve real-world problems. Whether it's building emergency-response apps in 24 hours or teaching code to underprivileged students, I thrive at the intersection of creativity, logic, and impact.
 
